@@ -1,34 +1,59 @@
 <!DOCTYPE html>
 <html lang="ko">
-  <head>
-    <title>저축은행중앙회 마크업진행표</title>
-    <link rel="stylesheet" href="/docs/css/index.css">
-    <meta charset="UTF-8">
-    <script type="text/javascript" src="/js/index.js"></script>
-  </head>
-  <body>
-    <div id="wrap">
-      <header id="header">
-        <div class="inner"> 
-          <h1 class="title">중앙회 마크업 진행표</h1>
-          <ul class="nav" id="topNav">
-            <li> <a href="/coding_list.html">페이지 리스트</a></li>
-            <li> <a href="/markupguide.html">마크업 가이드</a></li>
-          </ul>
-        </div>
-      </header>
-      <div id="contents"> 
-        <div class="side_nav" id="sideNav">
-          <div id="pages"> 
-            <div id="markupGuide">
-              <h2 class="side_title">페이지 리스트</h2>
-              <div id="treemenu"></div>
-            </div>
-          </div>
-        </div>
-        <div class="contents"> 
-        </div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>만운 · 앱 개발</title>
+  <meta name="description" content="만운이 만들고 운영하는 모바일 앱 안내 페이지입니다.">
+  <style>
+    :root { --ink:#2b2622; --soft:#6f655d; --line:#eadfd4; --bg:#fbf7f2; --card:#ffffff; --accent:#c8875a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+    .wrap { max-width:760px; margin:0 auto; padding:56px 20px 40px; }
+    header h1 { font-size:32px; margin:0 0 6px; letter-spacing:-0.5px; }
+    header p { margin:0; color:var(--soft); }
+    h2 { font-size:18px; margin:44px 0 14px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 22px; }
+    .app h3 { margin:0 0 4px; font-size:18px; }
+    .app p { margin:0 0 12px; color:var(--soft); font-size:15px; }
+    .links a { display:inline-block; margin:4px 8px 0 0; padding:8px 14px; border-radius:999px; border:1px solid var(--line); color:var(--ink); text-decoration:none; font-size:14px; }
+    .links a.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    dl { margin:0; display:grid; grid-template-columns:120px 1fr; gap:8px 12px; font-size:15px; }
+    dt { color:var(--soft); }
+    dd { margin:0; }
+    a { color:var(--accent); }
+    footer { margin-top:48px; color:var(--soft); font-size:13px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>만운</h1>
+      <p>일상에서 바로 쓰는 작은 앱을 만들고 운영합니다.</p>
+    </header>
+
+    <h2>앱</h2>
+    <div class="card app">
+      <h3>생활계산기</h3>
+      <p>나만의 계산기, 수입·지출 장부, 소분 계산, 영수증 스캔, 더치페이까지 생활에 필요한 계산을 한곳에서.</p>
+      <div class="links">
+        <a class="primary" href="https://play.google.com/store/apps/details?id=com.leokim7783.lifecalculator">Google Play에서 보기</a>
+        <a href="https://gilchaekim.github.io/app-policies/lifecalculator/privacy-policy.html">개인정보처리방침</a>
       </div>
     </div>
-  </body>
+
+    <h2>사업자 정보</h2>
+    <div class="card">
+      <dl>
+        <dt>상호</dt><dd>만운</dd>
+        <dt>대표</dt><dd>김길채</dd>
+        <dt>주소</dt><dd>서울특별시 강서구 강서로 186, 3층 3088호 (화곡동, 삼덕빌딩)</dd>
+        <dt>이메일</dt><dd><a href="mailto:leokim7783@gmail.com">leokim7783@gmail.com</a></dd>
+        <dt>웹사이트</dt><dd><a href="https://manunlab.com">manunlab.com</a></dd>
+      </dl>
+    </div>
+
+    <footer>© 2026 만운. All rights reserved.</footer>
+  </div>
+</body>
 </html>
